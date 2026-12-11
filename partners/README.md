@@ -1,0 +1,60 @@
+# links.kiripost.com/partners — Kiripost insights page
+
+Static page for PR clients and funders. All figures live in `data.json`; the page reads it when it loads.
+
+## Files
+
+```
+partners/
+  index.html   page, styles and script (English)
+  data.json    every figure, the enquiry contacts, and which figures appear where
+  assets/      Kiripost logos (navy for light backgrounds, white for navy)
+  README.md    this guide
+```
+
+## Before publishing
+
+1. In `data.json` › `contact`, type the enquiry email and the Telegram username (without @). While empty, the buttons show "to be added".
+2. In `index.html`, replace both `G-XXXXXXXXXX` with the kiripost.com GA4 Measurement ID.
+3. Fill in the three yellow "Trust and standards" placeholders in `index.html`, and remove the line "Placeholder: add Kiripost's policy…".
+4. Optional: add the licensed PP Mori web fonts as `assets/fonts/PPMori-Regular.woff2` and `assets/fonts/PPMori-SemiBold.woff2`. Without them the page uses the system font.
+
+## Upload (same as /traffic/)
+
+In the kiripost-links GitHub repo: Add file › Upload files, drag the whole `partners` folder in, Commit. Cloudflare publishes it at links.kiripost.com/partners/.
+To update figures later, upload only the new `data.json`.
+
+## Live figures from the Top 5 system
+
+The page can read its numbers straight from the Top 5 Annual file and the Kiripost YouTube export sheet through a small web app, the **Kiripost insights feed** (`kiripost_insights_feed.gs`). Set it up once:
+
+1. Signed in with the Top 5 work account, go to script.google.com › New project, and name it "Kiripost insights feed".
+2. Paste `kiripost_insights_feed.gs` into Code.gs. Project Settings › tick "Show appsscript.json" and paste `kiripost_insights_feed_appsscript.json` (read-only Sheets access).
+3. Run `testFeed` once and approve. View the log: it should list every figure.
+4. Deploy › New deployment › type Web app · Execute as: Me · Who has access: Anyone › Deploy. Copy the Web app URL (ends in /exec).
+5. Paste it into `data.json` › `live_url` and upload `data.json`.
+
+From then on the page shows the latest figures each time it is opened (cached for 3 hours). It always uses the newest "Dashboard YYYY" tab, so in January it moves to the new year by itself once that year's dashboards are built. If the feed can't be reached, the page shows the values in `data.json`.
+
+After you change the feed's code, use Deploy › Manage deployments › Edit › Version: New version, so the URL stays the same.
+
+## Monthly update
+
+Each figure in `data.json` has `value`, `metric`, `platform`, `from`, `to`, `source`, `note` and `refresh`.
+
+- `refresh: "live-feed"` = the number comes from the insights feed when `live_url` is set. Nothing to do; optionally copy the latest values into `data.json` now and then so the fallback isn't too old.
+- `refresh: "manual"` = type it yourself (Instagram until it is added to the feed, partner example).
+- Change `updated` at the top to the date you updated it.
+- `display` overrides how a figure is shown (used for percentages). `placeholder: true` shows the card as "coming".
+- Instagram: fill `ig_placeholder` (and set `placeholder` to false) once the Instagram pull is done.
+- Partner example (Wing Bank Money Matters): stays hidden until `partner_proof.show` is set to `true`, which should only happen with the partner's agreement.
+
+Rules: use each platform's own metric name, give a date range, and never add figures from different platforms into one total.
+
+## GA4 event
+
+Clicks on the enquiry buttons send `enquiry_click` with `method` (email / telegram) and `position` (top / closing). To report on them, register `method` and `position` as event-scoped custom dimensions in GA4 (Admin › Custom definitions).
+
+## Khmer version (later)
+
+Copy `index.html` to `partners/km/index.html`, translate the page text, set `<html lang="km">` and `const LANG = 'km'`, change `data.json` to `../data.json` and the asset paths to `../assets/`, and add `label_km`, `name_km`, `kind_km` and `note_km` to `data.json`. Use គិរីផូស for Kiripost in Khmer text.
