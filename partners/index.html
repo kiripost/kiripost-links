@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js): replace G-XXXXXXXXXX with the kiripost.com Measurement ID -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner with Kiripost: audience and reach</title>
+<meta name="description" content="Kiripost's audience on kiripost.com, Facebook and YouTube, for partners and funders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* PP Mori: add the licensed web font files to assets/fonts/ to use it; until then the page falls back to the system font. */
+  @font-face { font-family: 'PP Mori'; src: url('assets/fonts/PPMori-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'PP Mori'; src: url('assets/fonts/PPMori-SemiBold.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+
+  :root {
+    --navy: #122d4a; --panel: #0b3e68; --blue: #065091; --cyan: #009fe3; --pale: #cce0ee;
+    --cream: #faf6f0; --beige: #c4bfb7; --grey: #5a564f; --line: #e6dfd3; --white: #ffffff;
+    --font: 'PP Mori', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --font-km: 'Kantumruy Pro', 'PP Mori', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--cream); color: var(--navy); font-family: var(--font); font-size: 18px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  :lang(km) { font-family: var(--font-km); line-height: 1.7; }
+  a { color: var(--blue); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-weight: 600; line-height: 1.1; margin: 0; }
+  h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 12px; }
+  .kicker { font-size: 14px; letter-spacing: .15em; text-transform: uppercase; color: var(--cyan); font-weight: 600; margin: 0 0 12px; }
+  .lead { color: var(--grey); max-width: 680px; margin: 0 0 32px; }
+  section { padding: 72px 0; }
+  sup a { text-decoration: none; font-size: 12px; color: var(--grey); margin-left: 2px; }
+
+  /* Hero */
+  .hero { background: var(--panel); color: var(--white); padding: 32px 0 72px; position: relative; overflow: hidden; }
+  .hero::after { content: ''; position: absolute; right: -10%; top: -40%; width: 60%; height: 180%; background: linear-gradient(135deg, #0062a4, #0090d4); transform: skewX(-18deg); opacity: .35; pointer-events: none; }
+  .hero .wrap { position: relative; z-index: 1; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 56px; }
+  .topbar img { width: 72px; height: auto; display: block; }
+  .topbar a.small { color: var(--pale); font-size: 15px; text-decoration: none; }
+  .hero h1 { font-size: clamp(36px, 6vw, 64px); max-width: 820px; letter-spacing: -.01em; }
+  .hero p.sub { color: var(--pale); font-size: 20px; max-width: 640px; margin: 20px 0 40px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .tile { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 14px; padding: 24px; }
+  .tile .num { font-size: clamp(32px, 4.2vw, 48px); font-weight: 600; line-height: 1; letter-spacing: -.01em; }
+  .tile .lab { color: var(--pale); font-size: 16px; margin-top: 10px; }
+  .tile .when { color: var(--cyan); font-size: 13px; margin-top: 8px; }
+  .tile sup a { color: var(--pale); }
+
+  /* Buttons */
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 999px; font-family: inherit; font-size: 17px; font-weight: 600; text-decoration: none; border: 2px solid var(--blue); background: var(--blue); color: var(--white); cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--blue); }
+  .btn.placeholder { border-style: dashed; background: transparent; color: var(--grey); border-color: var(--beige); cursor: default; }
+  .band { background: var(--white); border-bottom: 1px solid var(--line); padding: 28px 0; }
+  .band .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
+  .band p { margin: 0; font-size: 20px; font-weight: 600; }
+
+  /* Audience */
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .stat { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .stat .num { color: var(--blue); font-size: 34px; font-weight: 600; line-height: 1.05; }
+  .stat .lab { font-size: 16px; margin-top: 8px; }
+  .stat .meta { color: var(--grey); font-size: 13px; margin-top: 10px; }
+
+  /* Platforms */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; }
+  .card .tag { color: var(--cyan); font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  .card h3 { font-size: 22px; margin: 8px 0 2px; }
+  .card .kind { color: var(--grey); font-size: 15px; margin-bottom: 18px; }
+  .card .num { color: var(--blue); font-size: 36px; font-weight: 600; line-height: 1; }
+  .card .lab { font-size: 16px; margin-top: 6px; }
+  .card ul { list-style: none; padding: 16px 0 0; margin: 16px 0 0; border-top: 1px solid var(--line); font-size: 15px; }
+  .card li { padding: 3px 0; }
+  .card li b { color: var(--navy); }
+  .card .meta { color: var(--grey); font-size: 13px; margin-top: auto; padding-top: 14px; }
+  .card.is-placeholder { border-style: dashed; }
+  .card.is-placeholder .num { color: var(--beige); }
+
+  /* Proof */
+  .proof { background: var(--navy); color: var(--white); border-radius: 18px; padding: 36px; display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; }
+  .proof .num { font-size: 64px; font-weight: 600; color: var(--cyan); line-height: 1; }
+  .proof p { margin: 0; font-size: 20px; }
+
+  /* Trust */
+  .trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .trust div { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  .trust h3 { font-size: 20px; margin-bottom: 8px; }
+  .todo { background: #fff4d6; border: 1px dashed #c9a227; color: #6b5300; padding: 2px 6px; border-radius: 4px; font-size: 15px; }
+
+  /* Closing */
+  .closing { background: var(--panel); color: var(--white); text-align: left; }
+  .closing h2 { color: var(--white); }
+  .closing p { color: var(--pale); max-width: 640px; margin: 0 0 28px; }
+  .closing .btn.ghost { color: var(--white); border-color: var(--white); }
+  .closing .btn.placeholder { color: var(--pale); border-color: rgba(255,255,255,.4); }
+
+  /* Sources */
+  .sources ol { padding-left: 22px; margin: 0; font-size: 14px; color: var(--grey); }
+  .sources li { margin-bottom: 10px; }
+  .sources li b { color: var(--navy); font-weight: 600; }
+  .sources .disclaimer { font-size: 15px; color: var(--navy); background: var(--white); border-left: 4px solid var(--cyan); padding: 14px 18px; margin: 0 0 24px; }
+  footer { padding: 28px 0 40px; color: var(--grey); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+  footer img { width: 48px; }
+
+  @media (max-width: 900px) {
+    .tiles, .cards, .trust { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .proof { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+  }
+  @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a href="https://kiripost.com"><img src="assets/kiripost_logo_white.png" alt="Kiripost"></a>
+      <a class="small" href="#sources">How we count</a>
+    </div>
+    <p class="kicker">Partner with Kiripost</p>
+    <h1>Reach readers who follow Cambodia, in English and Khmer.</h1>
+    <p class="sub">Kiripost's audience on kiripost.com, Facebook and YouTube, with a source and date range for every figure.</p>
+    <div class="tiles" id="hero-tiles"></div>
+  </div>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <p>Planning a campaign or funding a project? Talk to us.</p>
+    <div class="cta" data-cta="top"></div>
+  </div>
+</div>
+
+<section id="audience">
+  <div class="wrap">
+    <p class="kicker">Audience</p>
+    <h2>Who reads and watches Kiripost</h2>
+    <p class="lead">Readers on kiripost.com, viewers on our two Facebook Pages and on YouTube. Each figure stays on its own platform: we don't add them up, because the same person can be counted on several platforms.</p>
+    <div class="grid" id="audience-grid"></div>
+  </div>
+</section>
+
+<section id="platforms" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Platforms</p>
+    <h2>Where your story can run</h2>
+    <p class="lead">One key figure for each platform, with the period it covers.</p>
+    <div class="cards" id="platform-cards"></div>
+  </div>
+</section>
+
+<section id="proof" style="padding-top:0" hidden>
+  <div class="wrap"><div class="proof" id="proof-box"></div></div>
+</section>
+
+<section id="standards" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Trust and standards</p>
+    <h2>How partner content works at Kiripost</h2>
+    <p class="lead"><span class="todo">Placeholder: add Kiripost's policy. Do not publish until filled in.</span></p>
+    <div class="trust">
+      <div><h3>Clear labels</h3><p><span class="todo">How sponsored and PR content is labelled on kiripost.com and on social media.</span></p></div>
+      <div><h3>Independent editors</h3><p><span class="todo">How the newsroom stays independent from partners and funders.</span></p></div>
+      <div><h3>What we accept</h3><p><span class="todo">Which partners and topics Kiripost accepts or declines.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <p class="kicker">Get in touch</p>
+    <h2>Let's talk about your audience</h2>
+    <p>Tell us what you want to reach and when. We'll suggest formats and send the latest figures.</p>
+    <div class="cta" data-cta="closing"></div>
+  </div>
+</section>
+
+<section class="sources" id="sources">
+  <div class="wrap">
+    <p class="kicker">Sources</p>
+    <h2>How we count</h2>
+    <p class="disclaimer" id="disclaimer"></p>
+    <ol id="source-list"></ol>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span id="updated"></span>
+    <img src="assets/kiripost_logo_navy.png" alt="Kiripost">
+  </div>
+</footer>
+
+<script>
+(function () {
+  const LANG = 'en';
+  const MONTHS = { en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], km: ['មករា','កុម្ភៈ','មីនា','មេសា','ឧសភា','មិថុនា','កក្កដា','សីហា','កញ្ញា','តុលា','វិច្ឆិកា','ធ្នូ'] };
+  const fmtNum = v => Number(v).toLocaleString('en-US');
+  const fmtDate = s => { const [y, m, d] = s.split('-').map(Number); return d + ' ' + MONTHS[LANG][m - 1] + ' ' + y; };
+  const range = f => !f.from ? '' : f.from === f.to ? 'on ' + fmtDate(f.from) : fmtDate(f.from) + ' – ' + fmtDate(f.to);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  // data.json holds labels, sources and fallback values; if live_url is set, the latest numbers come from the insights feed (Top 5 system).
+  const timeout = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('timeout')), ms))]);
+  fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(D => {
+    if (!D.live_url) return D;
+    return timeout(fetch(D.live_url).then(r => r.json()), 8000).then(L => {
+      if (!L || !L.ok || !L.figures) return D;
+      Object.keys(L.figures).forEach(id => { if (D.figures[id]) Object.assign(D.figures[id], L.figures[id]); });
+      if (L.built) D.updated = L.built;
+      D.live = true;
+      return D;
+    }).catch(() => D);
+  }).then(D => {
+    const F = D.figures, order = [];
+    const ref = id => { let n = order.indexOf(id); if (n < 0) { order.push(id); n = order.length - 1; } return n + 1; };
+    const sup = id => '<sup><a href="#src-' + id + '" aria-label="Source ' + ref(id) + '">[' + ref(id) + ']</a></sup>';
+    const shown = f => f.display || (f.value === null || f.value === undefined ? '—' : fmtNum(f.value));
+    const label = f => f['label_' + LANG] || f.label_en;
+
+    // Hero
+    document.getElementById('hero-tiles').innerHTML = D.hero.map(id => { const f = F[id];
+      return '<div class="tile"><div class="num">' + esc(shown(f)) + '</div><div class="lab">' + esc(label(f)) + sup(id) + '</div><div class="when">' + esc(range(f)) + '</div></div>'; }).join('');
+
+    // Audience
+    document.getElementById('audience-grid').innerHTML = D.audience.map(id => { const f = F[id];
+      return '<div class="stat"><div class="num">' + esc(shown(f)) + '</div><div class="lab">' + esc(label(f)) + sup(id) + '</div><div class="meta">' + esc(f.platform) + ' · ' + esc(range(f)) + '</div></div>'; }).join('');
+
+    // Platforms
+    document.getElementById('platform-cards').innerHTML = D.platforms.map(p => { const f = F[p.main], ph = !!f.placeholder, mainSup = sup(p.main);
+      const more = (p.more || []).map(id => '<li><b>' + esc(shown(F[id])) + '</b> ' + esc(label(F[id])) + sup(id) + '</li>').join('');
+      return '<div class="card' + (ph ? ' is-placeholder' : '') + '"><span class="tag">' + esc(p['kind_' + LANG] || p.kind_en) + '</span><h3>' + esc(p['name_' + LANG] || p.name_en) + '</h3><div class="kind"></div>' +
+        '<div class="num">' + esc(shown(f)) + '</div><div class="lab">' + esc(label(f)) + mainSup + '</div>' + (more ? '<ul>' + more + '</ul>' : '') +
+        '<div class="meta">' + esc(ph ? 'Coming soon' : range(f)) + '</div></div>'; }).join('');
+
+    // Partner proof (only with the partner's agreement)
+    if (D.partner_proof && D.partner_proof.show) { const id = D.partner_proof.figure, f = F[id];
+      document.getElementById('proof').hidden = false;
+      document.getElementById('proof-box').innerHTML = '<div class="num">' + esc(shown(f)) + '</div><p>' + esc(label(f)) + sup(id) + '<br><small>' + esc(range(f)) + '</small></p>'; }
+
+    // Buttons
+    const c = D.contact || {}, email = (c.email || '').trim(), tg = (c.telegram || '').trim().replace(/^@/, '');
+    document.querySelectorAll('[data-cta]').forEach(box => { const pos = box.getAttribute('data-cta');
+      const b1 = email ? '<a class="btn" data-method="email" data-pos="' + pos + '" href="mailto:' + esc(email) + '?subject=' + encodeURIComponent('Partnering with Kiripost') + '">Email us</a>'
+                       : '<span class="btn placeholder" title="Add the email in data.json">Email: address to be added</span>';
+      const b2 = tg ? '<a class="btn ghost" data-method="telegram" data-pos="' + pos + '" href="https://t.me/' + esc(tg) + '" target="_blank" rel="noopener">Message on Telegram</a>'
+                    : '<span class="btn placeholder" title="Add the Telegram username in data.json">Telegram: to be added</span>';
+      box.innerHTML = b1 + b2; });
+    document.addEventListener('click', e => { const a = e.target.closest('a[data-method]'); if (!a || typeof gtag !== 'function') return;
+      gtag('event', 'enquiry_click', { method: a.getAttribute('data-method'), position: a.getAttribute('data-pos') }); });
+
+    // Sources, numbered in the order figures appear on the page
+    document.getElementById('disclaimer').textContent = D['note_' + LANG] || D.note_en;
+    document.getElementById('source-list').innerHTML = order.map(id => { const f = F[id];
+      return '<li id="src-' + id + '"><b>' + esc(f.metric) + '</b>, ' + esc(f.platform) + (range(f) ? ', ' + esc(range(f)) : '') + '. Source: ' + esc(f.source) + '.' + (f.note ? ' ' + esc(f.note) : '') + '</li>'; }).join('');
+    document.getElementById('updated').textContent = (D.live ? 'Figures read from the Kiripost Top 5 system on ' : 'Figures updated ') + fmtDate(D.updated) + '.';
+  }).catch(() => {
+    document.getElementById('hero-tiles').innerHTML = '<p>Figures could not be loaded.</p>';
+  });
+})();
+</script>
+</body>
+</html>
