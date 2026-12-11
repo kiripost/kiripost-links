@@ -13,11 +13,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Partner with Kiripost: audience and reach</title>
 <meta name="description" content="Kiripost's audience on kiripost.com, Facebook and YouTube, for partners and funders.">
-<meta property="og:image" content="https://links.kiripost.com/partners/assets/og-partners.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://links.kiripost.com/partners/">
 <meta property="og:title" content="Partner with Kiripost: audience and reach">
 <meta property="og:description" content="Readers and viewers on kiripost.com, Facebook and YouTube, with a source for every figure.">
+<meta property="og:image" content="https://links.kiripost.com/partners/assets/og-partners.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Partner with Kiripost: audience and reach, in English and Khmer">
@@ -124,6 +124,72 @@
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
   footer img { width: 48px; }
 
+
+  /* Scrolly "Our reach": night-navy section, sticky artwork, steps scroll past it */
+  .reach { background: radial-gradient(circle at 70% 40%, #1d4a7a 0%, #0f1924 60%); color: var(--white); padding: 72px 0 0; }
+  .reach .kicker { color: #14b3f7; } .reach h2 { color: var(--white); }
+  .scrolly { position: relative; display: grid; grid-template-columns: minmax(300px, 400px) 1fr; gap: 40px; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  .stage { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; grid-column: 2; grid-row: 1; }
+  .art { width: 100%; }
+  .art-frame { position: relative; width: 100%; aspect-ratio: 640 / 600; max-height: 94vh; margin: 0 auto; }
+  .art-inner { position: absolute; left: 0; top: 0; width: 640px; height: 600px; transform-origin: 0 0; }
+  .art-svg { position: absolute; inset: 0; overflow: visible; }
+  .steps { grid-column: 1; grid-row: 1; padding: 30vh 0 45vh; }
+  .step { min-height: 80vh; display: flex; align-items: center; }
+  .step .box { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 24px 26px; backdrop-filter: blur(6px); opacity: .35; transform: translateY(10px); transition: opacity .5s, transform .5s; }
+  .step.on .box { opacity: 1; transform: none; }
+  .step h3 { font-size: 27px; margin: 6px 0 10px; color: var(--white); }
+  .step p { margin: 0; font-size: 18px; color: #d6e2ee; }
+  .step p b { color: var(--white); }
+  .step .kicker { margin: 0; color: #14b3f7; }
+  .reach sup a { color: #9fb0c3; }
+  .step .cta { margin-top: 18px; }
+  .reach .btn.placeholder { color: #cfdbe8; border-color: rgba(255,255,255,.35); }
+  .reach .btn.ghost { color: var(--white); border-color: var(--white); }
+  .figlist { margin-top: 16px; }
+  .figlist .f { display: flex; align-items: center; gap: 14px; padding: 8px 0 8px 14px; border-left: 4px solid var(--c); margin-bottom: 10px; }
+  .figlist .ic { width: 40px; height: 40px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center; background: var(--c); color: #0f1924; }
+  .figlist b { display: block; font-size: 30px; line-height: 1; letter-spacing: -.01em; color: var(--white); font-variant-numeric: tabular-nums; }
+  .figlist span { display: block; margin-top: 5px; font-size: 14px; font-weight: 600; color: #cfdbe8; }
+  /* artwork layers: hidden until their step */
+  .art .L-grid { opacity: 0; transition: opacity 1s; }
+  .art .bm-base { opacity: 0; transition: opacity 1.2s; } .art .bm-hot { opacity: 0; transition: opacity 1.4s .2s; }
+  .art .tablet { opacity: 0; transform: translateY(30px); transform-box: view-box; transition: opacity .8s, transform .8s; }
+  .art .t-head, .art .t-lead, .art .t-lines, .art .t-card { opacity: 0; transition: opacity .5s; }
+  .art .t-hot { opacity: 0; transition: opacity 1s; } .art .t-pp { opacity: 0; transition: opacity .4s; }
+  .art .ln-pp path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1s ease .3s; } .art .ln-pp circle { opacity: 0; transition: opacity .3s 1.2s; }
+  .art .ln-x { opacity: 0; transition: opacity .6s var(--d); }
+  .art .phone { opacity: 0; transform: translate(60px, 40px); transition: opacity .8s, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .art .t-glow { opacity: .5; transition: opacity 1s; }
+  .art .tag { position: absolute; transform-origin: 50% 100%; transform: translate(-50%,-100%) perspective(500px) rotateX(16deg) rotateY(-10deg); padding: 9px 16px 9px 14px; border-radius: 10px; font: 700 21px/1 var(--font); letter-spacing: .02em; white-space: nowrap; box-shadow: 0 14px 24px rgba(0,0,0,.45); display: flex; align-items: center; gap: 9px;
+    opacity: 0; scale: .4; transition: opacity .4s var(--d), scale .5s cubic-bezier(.3,1.6,.5,1) var(--d); }
+  .art .tag i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .art .tag.xx, .art .tag.dn { background: #fff; color: #0f1924; } .art .tag.xx i, .art .tag.dn i { background: #14b3f7; }
+  .art .tag.dn { transform-origin: 50% 0; transform: translate(-50%,0) perspective(500px) rotateX(-14deg) rotateY(-10deg); }
+  .art .tag.pp { background: #14b3f7; color: #0f1924; font-size: 23px; } .art .tag.pp i { background: #0f1924; }
+  .art .tag::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 14px; height: 14px; background: inherit; transform: translateX(-50%) rotate(45deg); border-radius: 2px; z-index: -1; } .art .tag.dn::after { bottom: auto; top: -7px; }
+  /* step 1: the front page loads */
+  .art.s1 .L-grid { opacity: .55; } .art.s1 .bm-base { opacity: .12; }
+  .art.s1 .tablet { opacity: 1; transform: none; }
+  .art.s1 .t-head { opacity: 1; transition-delay: .5s; } .art.s1 .t-lead { opacity: 1; transition-delay: .8s; } .art.s1 .t-lines { opacity: 1; transition-delay: 1.1s; } .art.s1 .t-card { opacity: 1; transition-delay: calc(1.2s + var(--d)); }
+  /* step 2: Cambodia lights up, Phnom Penh pops out */
+  .art.s2 .bm-base { opacity: .3; } .art.s2 .bm-hot { opacity: .85; } .art.s2 .t-hot { opacity: 1; } .art.s2 .t-pp { opacity: 1; }
+  .art.s2 .ln-pp path { stroke-dashoffset: 0; } .art.s2 .ln-pp circle { opacity: 1; } .art.s2 .tag.pp { opacity: 1; scale: 1; --d: 1s; }
+  /* step 3: lines and labels to readers abroad */
+  .art.s3 .ln-x { opacity: 1; } .art.s3 .tag.xx, .art.s3 .tag.dn { opacity: 1; scale: 1; }
+  /* step 4: the phone slides in */
+  .art.s4 .phone { opacity: 1; transform: none; } .art.s4 .t-glow { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) { .art *, .art .tag, .step .box { transition: none !important; } }
+  @media (max-width: 900px) {
+    .scrolly { display: block; padding: 0; }
+    .stage { height: 58vh; top: 0; z-index: 0; padding: 0 8px; }
+    .art-frame { max-height: 56vh; }
+    .steps { position: relative; z-index: 1; padding: 0 16px 20vh; }
+    .step { min-height: 100vh; align-items: flex-end; padding-bottom: 4vh; }
+    .step .box { padding: 18px 20px; opacity: 1; background: rgba(15,25,36,.92); } .step h3 { font-size: 22px; } .step p { font-size: 16px; }
+    .figlist b { font-size: 24px; }
+  }
+
   @media (max-width: 900px) {
     .tiles, .cards, .trust { grid-template-columns: 1fr; }
     .grid { grid-template-columns: repeat(2, 1fr); }
@@ -154,6 +220,15 @@
     <div class="cta" data-cta="top"></div>
   </div>
 </div>
+
+
+<section id="reach" class="reach">
+  <div class="wrap"><p class="kicker">Our reach</p><h2>From the newsroom to readers at home and abroad</h2></div>
+  <div class="scrolly">
+    <div class="stage"><div class="art" id="art" aria-hidden="false"></div></div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
 
 <section id="audience">
   <div class="wrap">
@@ -245,6 +320,34 @@
     // Hero
     document.getElementById('hero-tiles').innerHTML = D.hero.map(id => { const f = F[id];
       return '<div class="tile"><div class="num">' + esc(shown(f)) + '</div><div class="lab">' + esc(label(f)) + sup(id) + '</div><div class="when">' + esc(range(f)) + '</div></div>'; }).join('');
+
+    // Scrolly: steps from data.json, artwork from assets/scrolly-art.html
+    const ICON = {
+      web: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>',
+      social: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H10l-4 4v-4H4z"/><path d="M8 9h8M8 12.5h5" stroke-linecap="round"/></svg>',
+      video: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>' };
+    const COLORS = ['#14b3f7', '#5cc6f5', '#cce0ee', '#9fb0c3'];
+    const tpl = t => t.replace(/\{(\w+)(?::(\w+))?\}/g, (m, id, part) => { const f = F[id]; if (!f) return m;
+      return part === 'label' ? esc(label(f)) : part === 'range' ? esc(range(f)) : '<b>' + esc(shown(f)) + '</b>' + sup(id); });
+    const figs = list => '<div class="figlist">' + list.map((x, i) => { const f = F[x[0]]; if (!f) return '';
+      return '<div class="f" style="--c:' + COLORS[i % 4] + '"><div class="ic">' + (ICON[x[1]] || '') + '</div><div><b class="count" data-v="' + (f.value === null ? '' : f.value) + '">' + esc(shown(f)) + '</b><span>' + esc(x[2] || label(f)) + sup(x[0]) + '</span></div></div>'; }).join('') + '</div>';
+    document.getElementById('steps').innerHTML = (D.scrolly || []).map(s =>
+      '<div class="step" data-art="' + s.art + '"><div class="box"><p class="kicker">' + esc(s['kicker_' + LANG] || s.kicker_en) + '</p><h3>' + esc(s['title_' + LANG] || s.title_en) + '</h3><p>' + tpl(s['text_' + LANG] || s.text_en) + '</p>' +
+      (s.figs ? figs(s.figs) : '') + (s.cta ? '<div class="cta" data-cta="scrolly"></div>' : '') + '</div></div>').join('');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const countUp = box => { if (reduce) return; box.querySelectorAll('.count').forEach(el => { const v = Number(el.dataset.v); if (!v || el.dataset.done) return; el.dataset.done = 1;
+      const t0 = performance.now(), dur = 1400; const tick = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(v * e).toLocaleString('en-US'); if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); }); };
+    fetch('assets/scrolly-art.html').then(r => r.text()).then(html => {
+      const art = document.getElementById('art'); art.innerHTML = html;
+      const frame = art.querySelector('.art-frame'), inner = art.querySelector('.art-inner');
+      const fit = () => { inner.style.transform = 'scale(' + (frame.clientWidth / 640) + ')'; };
+      fit(); if ('ResizeObserver' in window) new ResizeObserver(fit).observe(frame); else window.addEventListener('resize', fit);
+      const setArt = n => { for (let i = 1; i <= 5; i++) art.classList.toggle('s' + i, i <= n); };
+      if (reduce || !('IntersectionObserver' in window)) { setArt(5); document.querySelectorAll('.step').forEach(x => x.classList.add('on')); return; }
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) {
+        document.querySelectorAll('.step').forEach(x => x.classList.toggle('on', x === e.target)); setArt(Number(e.target.dataset.art)); countUp(e.target); } }), { rootMargin: '-45% 0px -45% 0px' });
+      document.querySelectorAll('.step').forEach(x => io.observe(x));
+    });
 
     // Audience
     document.getElementById('audience-grid').innerHTML = D.audience.map(id => { const f = F[id];

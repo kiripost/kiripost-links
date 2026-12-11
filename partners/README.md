@@ -38,6 +38,20 @@ From then on the page shows the latest figures each time it is opened (cached fo
 
 After you change the feed's code, use Deploy › Manage deployments › Edit › Version: New version, so the URL stays the same.
 
+## Scrolly and artwork
+
+The "Our reach" section is a scrolly on a night-navy background: the artwork (`assets/scrolly-art.html`) stays on screen while five steps scroll past.
+
+1. A digital newsroom: the Kiripost front page loads on the tablet.
+2. Read across Cambodia: the dot map lights up and "Phnom Penh" pops out of the screen.
+3. Followed from abroad: dotted lines and US, Singapore and Australia labels pop out.
+4. On every platform: the phone slides in; the four figures (website, two Facebook Pages, YouTube) count up next to their icons.
+5. Call to action with the enquiry buttons.
+
+- Step text lives in `data.json` › `scrolly`. `{id}` inserts a figure with its source number, `{id:label}` its label, `{id:range}` its date range. `figs` lists the figures shown with icons in a step (`web`, `social` or `video` icon). `art` is the layer level (1–5).
+- Readers whose devices ask for reduced motion see the finished artwork without animation or counting.
+- The artwork is made with `tools/gen_scrolly.py`; the share thumbnail `assets/og-partners.png` uses the same design. The lines show direction only, not distance.
+
 ## Monthly update
 
 Each figure in `data.json` has `value`, `metric`, `platform`, `from`, `to`, `source`, `note` and `refresh`.

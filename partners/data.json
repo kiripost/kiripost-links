@@ -13,6 +13,61 @@
     "fb_views",
     "fbkh_views"
   ],
+  "scrolly": [
+    {
+      "art": 1,
+      "kicker_en": "Newsroom",
+      "title_en": "A digital newsroom",
+      "text_en": "Kiripost published {web_articles} stories on kiripost.com ({web_articles:range}), in English and Khmer, and shares them on Facebook and YouTube."
+    },
+    {
+      "art": 2,
+      "kicker_en": "Cambodia",
+      "title_en": "Read across Cambodia",
+      "text_en": "{web_cambodia} {web_cambodia:label}, {web_cambodia:range}."
+    },
+    {
+      "art": 3,
+      "kicker_en": "Abroad",
+      "title_en": "And followed from abroad",
+      "text_en": "Readers also follow Kiripost from the US, Australia, Singapore and beyond. On YouTube, {yt_us} {yt_us:label} ({yt_us:range})."
+    },
+    {
+      "art": 4,
+      "kicker_en": "Platforms",
+      "title_en": "On every platform",
+      "text_en": "Facebook and website: {fb_views:range}. YouTube: {yt_views:range}.",
+      "figs": [
+        [
+          "web_views",
+          "web",
+          "views on kiripost.com"
+        ],
+        [
+          "fb_views",
+          "social",
+          "Facebook views · Kiripost Page"
+        ],
+        [
+          "fbkh_views",
+          "social",
+          "Facebook views · Kiripost Khmer Page"
+        ],
+        [
+          "yt_views",
+          "video",
+          "views on YouTube"
+        ]
+      ]
+    },
+    {
+      "art": 5,
+      "kicker_en": "Partner with us",
+      "title_en": "Put your story in front of them",
+      "text_en": "Tell us what you want to reach and when, and we'll suggest formats.",
+      "cta": true
+    }
+  ],
   "audience": [
     "web_readers_month",
     "web_returning",
@@ -368,6 +423,18 @@
       "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Dashboard 2026 tab)",
       "note": "Shown only with the partner's agreement.",
       "refresh": "manual"
+    },
+    "yt_us": {
+      "value": null,
+      "display": "28%",
+      "label_en": "of YouTube views with a known country came from the US",
+      "metric": "Views by country (YouTube Analytics), share of views with a known country",
+      "platform": "YouTube: Kiripost channel",
+      "from": "2026-01-01",
+      "to": "2026-12-09",
+      "source": "YouTube Analytics API, channel-owner export sheet (Kiripost YouTube export, Countries tab)",
+      "note": "United States 2,791 of 9,928 views with a known country (28.1%). YouTube gives a country for about half of all views.",
+      "refresh": "live-feed"
     }
   }
 }
