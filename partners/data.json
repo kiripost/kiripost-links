@@ -1,0 +1,373 @@
+{
+  "updated": "2026-12-11",
+  "live_url": "https://script.google.com/macros/s/AKfycbycTaQGpyw4AV9pVcArf76940M9rPjTR-rVGdh5JNk-8as01AEshAPGvV80-ckJfz5g/exec",
+  "_live_help": "Paste the web app URL of the Kiripost insights feed (ends in /exec). The page then shows the latest figures from the Top 5 system; the values below are used only if the feed cannot be reached.",
+  "note_en": "These are Kiripost's own platform figures, taken from each platform's analytics (GA4, Meta, YouTube Analytics). They are not independently audited. Platforms count views differently, so figures from different platforms are not added together.",
+  "contact": {
+    "email": "",
+    "telegram": "",
+    "_help": "Type the enquiry email (e.g. partners@...) and the Telegram username without @. While empty, the buttons show a placeholder."
+  },
+  "hero": [
+    "web_views",
+    "fb_views",
+    "fbkh_views"
+  ],
+  "audience": [
+    "web_readers_month",
+    "web_returning",
+    "web_cambodia",
+    "web_devices",
+    "fb_viewers",
+    "fbkh_viewers",
+    "yt_men",
+    "yt_35plus"
+  ],
+  "platforms": [
+    {
+      "id": "web",
+      "name_en": "kiripost.com",
+      "kind_en": "Website (English and Khmer stories)",
+      "main": "web_views",
+      "more": [
+        "web_articles",
+        "web_readers_month"
+      ]
+    },
+    {
+      "id": "fb",
+      "name_en": "Facebook: Kiripost",
+      "kind_en": "Posts, reels and videos",
+      "main": "fb_views",
+      "more": [
+        "fb_interactions",
+        "fb_watch"
+      ]
+    },
+    {
+      "id": "fbkh",
+      "name_en": "Facebook: Kiripost Khmer",
+      "kind_en": "Khmer-language posts, reels and videos",
+      "main": "fbkh_views",
+      "more": [
+        "fbkh_interactions",
+        "fbkh_watch"
+      ]
+    },
+    {
+      "id": "yt",
+      "name_en": "YouTube",
+      "kind_en": "Explainers, interviews and Shorts",
+      "main": "yt_views",
+      "more": [
+        "yt_subs",
+        "yt_watch"
+      ]
+    },
+    {
+      "id": "ig",
+      "name_en": "Instagram",
+      "kind_en": "@kiripostmedia",
+      "main": "ig_placeholder",
+      "more": []
+    },
+    {
+      "id": "sent",
+      "name_en": "Readers sent to kiripost.com",
+      "kind_en": "From social platforms and messaging apps",
+      "main": "sent_fb",
+      "more": [
+        "sent_x",
+        "sent_li",
+        "sent_tg"
+      ]
+    }
+  ],
+  "partner_proof": {
+    "show": false,
+    "_help": "Set show to true only after the partner agrees to be named.",
+    "figure": "proof_wing"
+  },
+  "figures": {
+    "web_views": {
+      "value": 674256,
+      "label_en": "views of Kiripost stories on kiripost.com",
+      "metric": "Views (GA4), leaving out views that look automated",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Dashboard 2026 tab)",
+      "note": "GA4 counted 734,053 Views in total; 59,797 (8%) came from traffic that looks automated and are left out.",
+      "refresh": "live-feed"
+    },
+    "web_readers_month": {
+      "value": 45280,
+      "label_en": "readers a month on kiripost.com (average)",
+      "metric": "Active users (GA4), story pages, average of 11 months",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Readers 2026 tab)",
+      "note": "Average of the monthly Active users (498,078 across 11 months ÷ 11 = 45,279.8). Monthly readers can't be added into a yearly total, because the same person can read in several months.",
+      "refresh": "live-feed"
+    },
+    "web_returning": {
+      "value": 5686,
+      "label_en": "returning readers a month, 13% of readers",
+      "metric": "Returning users (GA4), monthly average",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Dashboard 2026 tab)",
+      "note": "In the same months of 2025, returning readers were 7% of readers.",
+      "refresh": "live-feed"
+    },
+    "web_cambodia": {
+      "value": 195374,
+      "label_en": "readers in Cambodia, 43% of all readers (Phnom Penh: 176,228)",
+      "metric": "Active users (GA4) by country and city",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Readers 2026 tab)",
+      "note": "Readers abroad include data-centre traffic with almost no reading time (for example Ashburn and Prineville in the US), so foreign shares are not shown.",
+      "refresh": "live-feed"
+    },
+    "web_devices": {
+      "value": null,
+      "display": "50% / 49%",
+      "label_en": "of readers on desktop / mobile",
+      "metric": "Active users (GA4) by device category",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Readers 2026 tab)",
+      "note": "Desktop 220,536 readers (49.6%), mobile 219,568 (49.3%), tablet 1.1%.",
+      "refresh": "live-feed"
+    },
+    "web_articles": {
+      "value": 3409,
+      "label_en": "stories published",
+      "metric": "Articles published (kiripost.com publish dates)",
+      "platform": "kiripost.com",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Kiripost Top 5 system (Dashboard 2026 tab)",
+      "note": "409 of these were also read in Khmer.",
+      "refresh": "live-feed"
+    },
+    "fb_views": {
+      "value": 46740655,
+      "label_en": "views on the Kiripost Facebook Page",
+      "metric": "Views (Meta)",
+      "platform": "Facebook: Kiripost Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook 2026 tab)",
+      "note": "Times content was on screen or played, repeats included. 37,411,735 organic and 9,328,920 (20%) from ads.",
+      "refresh": "live-feed"
+    },
+    "fb_viewers": {
+      "value": 1659366,
+      "label_en": "Facebook viewers a month, Kiripost Page (average)",
+      "metric": "Viewers (Meta), average of monthly figures",
+      "platform": "Facebook: Kiripost Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook 2026 tab)",
+      "note": "Viewers are unique people in a month; they can't be added across months or across the two Pages, because the same person can be counted more than once.",
+      "refresh": "live-feed"
+    },
+    "fb_interactions": {
+      "value": 3487839,
+      "label_en": "content interactions",
+      "metric": "Content interactions (Meta)",
+      "platform": "Facebook: Kiripost Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook 2026 tab)",
+      "note": "Reactions, comments and shares.",
+      "refresh": "live-feed"
+    },
+    "fb_watch": {
+      "value": 41551,
+      "label_en": "hours of video watched",
+      "metric": "Watch time in hours (Meta)",
+      "platform": "Facebook: Kiripost Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook 2026 tab)",
+      "note": "",
+      "refresh": "live-feed"
+    },
+    "fbkh_views": {
+      "value": 13569104,
+      "label_en": "views on the Kiripost Khmer Facebook Page",
+      "metric": "Views (Meta)",
+      "platform": "Facebook: Kiripost Khmer Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook Khmer 2026 tab)",
+      "note": "12,440,406 organic and 1,128,698 (8%) from ads.",
+      "refresh": "live-feed"
+    },
+    "fbkh_viewers": {
+      "value": 501017,
+      "label_en": "Facebook viewers a month, Kiripost Khmer Page (average)",
+      "metric": "Viewers (Meta), average of monthly figures",
+      "platform": "Facebook: Kiripost Khmer Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook Khmer 2026 tab)",
+      "note": "Not added to the Kiripost Page figure: some people follow both Pages.",
+      "refresh": "live-feed"
+    },
+    "fbkh_interactions": {
+      "value": 1093345,
+      "label_en": "content interactions",
+      "metric": "Content interactions (Meta)",
+      "platform": "Facebook: Kiripost Khmer Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook Khmer 2026 tab)",
+      "note": "Reactions, comments and shares.",
+      "refresh": "live-feed"
+    },
+    "fbkh_watch": {
+      "value": 17252,
+      "label_en": "hours of video watched",
+      "metric": "Watch time in hours (Meta)",
+      "platform": "Facebook: Kiripost Khmer Page",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "Meta Graph API, Page insights, via the Kiripost Top 5 system (Facebook Khmer 2026 tab)",
+      "note": "",
+      "refresh": "live-feed"
+    },
+    "yt_views": {
+      "value": 19355,
+      "label_en": "views on YouTube",
+      "metric": "Views (YouTube Analytics)",
+      "platform": "YouTube: Kiripost channel",
+      "from": "2026-01-01",
+      "to": "2026-12-09",
+      "source": "YouTube Analytics API, channel-owner export sheet (Kiripost YouTube export, Months tab)",
+      "note": "Views of all the channel's videos in 2026, old and new.",
+      "refresh": "live-feed"
+    },
+    "yt_subs": {
+      "value": 1340,
+      "label_en": "subscribers",
+      "metric": "Subscribers (YouTube Data API)",
+      "platform": "YouTube: Kiripost channel",
+      "from": "2026-12-11",
+      "to": "2026-12-11",
+      "source": "YouTube Data API, channel statistics (Kiripost YouTube export, Channel tab)",
+      "note": "Count on the day of the pull. 438 subscribers were gained in 2026 (to 9 December).",
+      "refresh": "live-feed"
+    },
+    "yt_watch": {
+      "value": 41599,
+      "label_en": "minutes watched",
+      "metric": "Watch time in minutes (YouTube Analytics)",
+      "platform": "YouTube: Kiripost channel",
+      "from": "2026-01-01",
+      "to": "2026-12-09",
+      "source": "YouTube Analytics API, channel-owner export sheet (Kiripost YouTube export, Months tab)",
+      "note": "",
+      "refresh": "live-feed"
+    },
+    "yt_men": {
+      "value": null,
+      "display": "80%",
+      "label_en": "of signed-in YouTube viewers are men",
+      "metric": "Viewer percentage by gender (YouTube Analytics)",
+      "platform": "YouTube: Kiripost channel",
+      "from": "2026-01-01",
+      "to": "2026-12-09",
+      "source": "YouTube Analytics API, channel-owner export sheet (Kiripost YouTube export, Audience tab)",
+      "note": "Covers only signed-in viewers YouTube can identify (79.6% men, 20.4% women).",
+      "refresh": "live-feed"
+    },
+    "yt_35plus": {
+      "value": null,
+      "display": "50%",
+      "label_en": "of signed-in YouTube viewers are 35 or older",
+      "metric": "Viewer percentage by age group (YouTube Analytics)",
+      "platform": "YouTube: Kiripost channel",
+      "from": "2026-01-01",
+      "to": "2026-12-09",
+      "source": "YouTube Analytics API, channel-owner export sheet (Kiripost YouTube export, Audience tab)",
+      "note": "Covers only signed-in viewers (50.4% aged 35 or older).",
+      "refresh": "live-feed"
+    },
+    "sent_fb": {
+      "value": 38939,
+      "label_en": "views on kiripost.com from Facebook",
+      "metric": "Views (GA4), leaving out views that look automated, source Facebook",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Social 2026 tab)",
+      "note": "Readers coming from both Kiripost Facebook Pages, not boosted posts.",
+      "refresh": "live-feed"
+    },
+    "sent_x": {
+      "value": 6965,
+      "label_en": "from X (Twitter)",
+      "metric": "Views (GA4), leaving out views that look automated, source X",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Social 2026 tab)",
+      "note": "",
+      "refresh": "live-feed"
+    },
+    "sent_li": {
+      "value": 5454,
+      "label_en": "from LinkedIn",
+      "metric": "Views (GA4), leaving out views that look automated, source LinkedIn",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Social 2026 tab)",
+      "note": "",
+      "refresh": "live-feed"
+    },
+    "sent_tg": {
+      "value": 2642,
+      "label_en": "from Telegram",
+      "metric": "Views (GA4), leaving out views that look automated, source Telegram",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Social 2026 tab)",
+      "note": "",
+      "refresh": "live-feed"
+    },
+    "ig_placeholder": {
+      "value": null,
+      "placeholder": true,
+      "display": "Figures coming",
+      "label_en": "Instagram views and followers",
+      "metric": "Views (Meta, Instagram)",
+      "platform": "Instagram: @kiripostmedia",
+      "from": "",
+      "to": "",
+      "source": "Meta Graph API, Instagram insights (pull started 11 Dec 2026, not finished)",
+      "note": "To fill in once the Instagram pull is done.",
+      "refresh": "manual"
+    },
+    "proof_wing": {
+      "value": 398,
+      "label_en": "median views per story in the Wing Bank Money Matters series, against 85 for the site",
+      "metric": "Median Views (GA4) per article, leaving out views that look automated",
+      "platform": "kiripost.com (GA4)",
+      "from": "2026-01-01",
+      "to": "2026-11-30",
+      "source": "GA4 property for kiripost.com, via the Kiripost Top 5 system (Dashboard 2026 tab)",
+      "note": "Shown only with the partner's agreement.",
+      "refresh": "manual"
+    }
+  }
+}
