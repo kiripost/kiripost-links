@@ -72,3 +72,20 @@ Clicks on the enquiry buttons send `enquiry_click` with `method` (email / telegr
 ## Khmer version (later)
 
 Copy `index.html` to `partners/km/index.html`, translate the page text, set `<html lang="km">` and `const LANG = 'km'`, change `data.json` to `../data.json` and the asset paths to `../assets/`, and add `label_km`, `name_km`, `kind_km` and `note_km` to `data.json`. Use គិរីផូស for Kiripost in Khmer text.
+
+## Page motion (December 2026 update)
+
+- **Top bar:** plain text "Partner with Kiripost" and section links, no logo. It stays at the top while you scroll and underlines the section you are in.
+- **Moving wall (hero):** a tilted wall of cards drifting slowly behind the headline, with a Pause button. The cards come from `wall.cards` in data.json:
+  - `story`: a real Kiripost headline and its section (optional `style`: bars, line or map adds a small chart);
+  - `figure` / `video`: shows a figure from the figures list (updates with the live feed);
+  - `khmer`: a Khmer headline.
+  Edit, add or remove cards there; keep headlines exactly as published.
+- **Highlighted words:** the cyan blocks sweep in on load ("readers", "Cambodia", "Let's talk.").
+- **Big numbers** under the hero count up when they come into view.
+- **Our reach:** the scrolly is unchanged.
+- **Audience:** cards fade in; rings, bars and people icons animate; numbers count up.
+- **Platforms:** list on the left, an example phone screen on the right that changes as each platform reaches the middle of the screen (phone hidden on mobile).
+- **Sources** are folded under "Sources: how we count"; tapping a footnote number opens them.
+- Visitors who turn on "reduce motion" get the page without movement (wall paused).
+- **Glass look:** panels, cards, buttons and the top bar are frosted see-through glass with rounded corners and a soft light edge, over a dark page with slowly drifting blurred Kiripost blues (the `.bgfx` layer). The theme is one block at the end of the styles in index.html, marked "Glass theme"; delete that block to go back to the light version.

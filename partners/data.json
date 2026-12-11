@@ -13,6 +13,106 @@
     "fb_views",
     "fbkh_views"
   ],
+  "wall": {
+    "_help": "Cards in the moving wall at the top of the page. story: a real Kiripost headline with its section. figure: shows a figure from the figures list below (it updates with the live feed). khmer: a Khmer headline. video: a YouTube figure with a play button. style can be bars, line or map to add a small chart.",
+    "cards": [
+      {
+        "type": "story",
+        "section": "Finance",
+        "headline": "Top Banks in Cambodia by Assets and Profit",
+        "style": "bars"
+      },
+      {
+        "type": "figure",
+        "id": "web_views"
+      },
+      {
+        "type": "story",
+        "section": "Economy",
+        "headline": "Cambodia ‘Minimised’ Impact of US Forced Labour Tariff, But Risks Remain"
+      },
+      {
+        "type": "khmer",
+        "headline": "ធនាគារឈីហ្វថា ការបង្កកបណ្ដោះអាសន្នលើគណនីផ្ទាល់ខ្លួនរបស់ម្ចាស់ភាគហ៊ុនម្នាក់មិនប៉ះពាល់ដល់ប្រតិបត្តិការរបស់ធនាគារឡើយ"
+      },
+      {
+        "type": "story",
+        "section": "Data story",
+        "headline": "Phnom Penh Road Closures, 12–17 November: Check Your Day on Our Interactive Map",
+        "style": "map"
+      },
+      {
+        "type": "figure",
+        "id": "fb_views"
+      },
+      {
+        "type": "story",
+        "section": "Health",
+        "headline": "Unregulated Whitening Products Misleading Customers, Causing Long-Term Damage"
+      },
+      {
+        "type": "video",
+        "id": "yt_views"
+      },
+      {
+        "type": "story",
+        "section": "Economy",
+        "headline": "Depositors to Give Banks Time as System Remains Solid, Says NBC Governor"
+      },
+      {
+        "type": "figure",
+        "id": "web_cambodia"
+      },
+      {
+        "type": "story",
+        "section": "Environment",
+        "headline": "Typhoon Bavi Triggers Weather Warnings Across Cambodia"
+      },
+      {
+        "type": "story",
+        "section": "Economy",
+        "headline": "Economic Shockwaves from Cambodia–Thailand Border Conflict Threaten 2026 Growth",
+        "style": "line"
+      },
+      {
+        "type": "figure",
+        "id": "fbkh_views"
+      },
+      {
+        "type": "story",
+        "section": "Business",
+        "headline": "Thai Cinema Brand Closes Operation In Cambodia After 12 Years Amid Wave of Boycotts"
+      },
+      {
+        "type": "story",
+        "section": "Sports",
+        "headline": "Hang Meas HDTV Given Exclusive Rights to Broadcast World Cup in Cambodia"
+      },
+      {
+        "type": "figure",
+        "id": "web_articles"
+      },
+      {
+        "type": "story",
+        "section": "Finance",
+        "headline": "Cambodia’s Banking Sector Resilient, Liquid, Despite Bank Closures, APD Bank Run, Say Industry Players",
+        "style": "bars"
+      },
+      {
+        "type": "story",
+        "section": "Business",
+        "headline": "Chen Zhi Arrested in Cambodia, Deported to China for Investigation"
+      },
+      {
+        "type": "figure",
+        "id": "fb_interactions"
+      },
+      {
+        "type": "figure",
+        "id": "yt_subs"
+      }
+    ]
+  },
   "scrolly": [
     {
       "art": 1,
